@@ -1,0 +1,1 @@
+Entrants build a small program whose output is one concrete Indonesian recipe: the dish, its ingredients with amounts, and clear steps a home cook can follow.
